@@ -37,72 +37,62 @@ style: |
   th { background: #e2e9f5; color: #2f5496; }
   th, td { border-color: #c8ced8; padding: 5px 12px; }
   tr:nth-child(2n) { background: #eaf0f8; }
+  section::after { color: #757070; font-size: 18px; right: 38px; bottom: 20px; }
+  section.cover { justify-content: center; text-align: center; padding: 70px 125px; }
+  section.cover h1 { position: static; font-size: 64px; padding-bottom: 25px; margin-bottom: 24px; }
+  section.cover p { font-size: 30px; color: #757070; font-weight: bold; }
   section.dense { font-size: 23px; }
   section.dense table { font-size: 20px; }
   section.dense th, section.dense td { padding: 4px 10px; }
-  section::after { color: #757070; font-size: 18px; right: 38px; bottom: 20px; }
+  section.dense h2 { font-size: 25px; margin-top: 12px; }
+---
+
+<!-- _class: cover -->
+<!-- _paginate: false -->
+
+# 週間報告
+
+2026/11/23 ～ 2026/11/29
 
 ---
 
-<!-- _class: dense -->
+# 活動時間・活動率
 
-# Activities this week
+| 分類 | 活動時間 | 活動率 |
+| :--- | ---: | ---: |
+| 研究 | 16時間00分 | 40.00% |
+| Security Topic | 7時間00分 | 17.50% |
+| 輪読 | 6時間00分 | 15.00% |
+| 自主学習 | 2時間00分 | 5.00% |
+| その他 | 1時間30分 | 3.75% |
+| **合計** | **32時間30分** | **81.25%** |
 
-対象期間：2026/11/23 ～ 2026/11/29
-
-基準活動時間：40時間／週（100%）
-
-| 分類 | 活動 | 活動時間 | 活動率 |
-| :--- | :--- | ---: | ---: |
-| 研究活動 | 研究 | 16時間 | 40% |
-| Regular work | Security Topic | 7時間 | 17.5% |
-| | 輪読 | 6時間 | 15% |
-| **Regular work 小計** | | **13時間** | **32.5%** |
-| Misc. | 自主学習 | 2時間 | 5% |
-| | その他（週間報告） | 1時間30分 | 3.75% |
-| **Misc. 小計** | | **3時間30分** | **8.75%** |
-| **合計** | | **32時間30分** | **81.25%** |
+週40時間を100%として算出．
 
 ---
 
-# 研究活動
+# 活動内容・進捗（研究）
 
-## 実施済み
-
-- 取得した実験ログの欠損の有無を確認
-- Web版の実験システムを修正し，分析しやすいCSV出力形式に変更
-- 関連研究を調査し，タップ情報を利用した認証の論文を確認
-
-## 進行中
-
-- 被験者実験を開始
-  - 一部データの取得方法は再検討が必要
-- 実験データを分析中（結果は未確定）
+- **被験者実験・データ確認**
+  - 被験者実験を開始し，取得ログの欠損の有無を確認した．
+  - 一部のデータは取得方法の再検討が必要．
+- **実験システムの修正**
+  - Web版を修正し，CSVを分析しやすい出力形式に変更した．
+- **関連研究の調査**
+  - タップ情報を利用した認証に関する論文を確認した．
+- **実験データの分析**
+  - 分析は進行中で，結果は未確定．
 
 ---
 
-# Regular work
+# 活動内容・進捗（発表準備ほか）
 
-## Security Topic
-
-- 進行中
-  - 発表準備を開始（テーマはAIエージェントの活用方法を予定）
-  - 環境構築を試行し，コンテナ内でのCodex Sandboxの起動に失敗
-- 実施済み
-  - DockerとDev Containerを調査
-
-## 輪読
-
-- 実施済み
-  - 論文を精読し，提案手法と評価方法を中心に発表資料を作成
-
----
-
-# Misc.
-
-## 実施済み
-
-- 自主学習
-  - セキュリティ技術を学習
-- その他
-  - 週間報告資料を作成
+- **Security Topic**
+  - 発表準備を開始した．テーマはAIエージェントの活用方法を予定している．
+  - DockerとDev Containerを調査した．コンテナ内でのCodex Sandboxの起動は失敗した．
+- **輪読**
+  - 論文を精読し，提案手法と評価方法を中心にスライドを作成した．
+- **自主学習**
+  - セキュリティ技術を学習した．
+- **その他**
+  - 週間報告資料を作成した．
